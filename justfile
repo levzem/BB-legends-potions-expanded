@@ -32,7 +32,7 @@ zip:
     mkdir -p dist
     stage=$(mktemp -d dist/.build.XXXXXX)
     trap 'rm -rf "$stage"' EXIT
-    zip -q -X -r "$stage/$MOD_ZIP" scripts mod_legends_potions_expanded gfx -i '*.nut' '*.png'
+    zip -q -X -r "$stage/$MOD_ZIP" scripts mod_legends_potions_expanded gfx ui -i '*.nut' '*.png' '*.js'
     unzip -tq "$stage/$MOD_ZIP"
     mv -f "$stage/$MOD_ZIP" "dist/$MOD_ZIP"
 

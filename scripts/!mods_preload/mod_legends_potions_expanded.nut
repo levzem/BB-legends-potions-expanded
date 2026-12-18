@@ -1,7 +1,7 @@
 ::LegendsPotionsExpanded <- {
 	ID = "mod_legends_potions_expanded",
 	Name = "Legends: Potions Expanded",
-	Version = "1.0.0",
+	Version = "1.1.0",
 	Origins = { ["scenario.anatomists"] = true },
 
 	function isEnabled(_origin)

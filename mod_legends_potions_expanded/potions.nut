@@ -440,9 +440,14 @@
 	],
 	ByKey = {},
 
+	function getItemScript(_potion)
+	{
+		return "scripts/items/misc/anatomist/legends_potions_expanded_" + _potion.Key + "_potion_item";
+	}
+
 	function createItem(_potion)
 	{
-		return ::new("scripts/items/misc/anatomist/legends_potions_expanded_" + _potion.Key + "_potion_item");
+		return ::new(this.getItemScript(_potion));
 	}
 
 	function isAcquired(_potion)

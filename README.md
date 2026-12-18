@@ -8,7 +8,7 @@ Works with Anatomists and campaigns using Always Anatomists.
 
 Requires Legends 19.4.0+, Modern Hooks 0.7.0+, and the Of Flesh and Faith DLC.
 
-Copy `mod_legends_potions_expanded-1.0.0.zip` into the game's `data` folder.
+Copy `mod_legends_potions_expanded-1.1.0.zip` into the game's `data` folder, replacing the older version.
 
 ## Potions
 

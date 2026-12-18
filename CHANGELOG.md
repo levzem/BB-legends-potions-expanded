@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- Added Breditor support for all 35 potions
+
 ## 1.0.0
 
 - Adapted 14 unfinished potion concepts from Legends, credited to its maintainers and contributors and marked with ★ in the [potion list](README.md#potions).
