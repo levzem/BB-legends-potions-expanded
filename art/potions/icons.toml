@@ -1,4 +1,4 @@
-# Edit these definitions, then run `just icons` or `just icon redback`.
+# Edit these definitions, then run `just icons` or `just icon bear`.
 version = 1
 output = "../.."                       # mod root; --output overrides this
 check_mod_coverage = true
@@ -101,15 +101,6 @@ position = [28, 49]
 rotation = -22.0
 flip_x = true
 
-[potions.conqueror]
-family = "ancient_undead"
-emblem = "emblems/conqueror.png"
-liquid_color = "#70345d"
-scale = 1.15
-position = [28, 49]
-rotation = -22.0
-flip_x = true
-
 [potions.mummy_infantry]
 family = "ancient_undead"
 emblem = "emblems/mummy_infantry.png"
@@ -146,15 +137,6 @@ position = [26, 49]
 rotation = -30.0
 flip_x = true
 
-[potions.fallen_betrayer]
-family = "zombies"
-emblem = "emblems/fallen_betrayer.png"
-liquid_color = "#5e2c6d"
-scale = 1.15
-position = [28, 49]
-rotation = -22.0
-flip_x = true
-
 [potions.treasure_hunter]
 family = "zombies"
 emblem = "emblems/treasure_hunter.png"
@@ -187,24 +169,6 @@ rotation = -22.0
 flip_x = true
 brightness = 1.0
 alpha_gain = 4.0
-
-[potions.orc_behemoth]
-family = "orcs"
-emblem = "emblems/orc_behemoth.png"
-liquid_color = "#29477c"
-scale = 1.2
-position = [30, 51]
-rotation = -26.0
-flip_x = false
-
-[potions.orc_elite]
-family = "orcs"
-emblem = "emblems/orc_elite.png"
-liquid_color = "#5f2e7a"
-scale = 1.50
-position = [32, 48]
-rotation = -28.0
-flip_x = false
 
 [potions.orc_mad_berserker]
 family = "orcs"
@@ -251,25 +215,6 @@ position = [29, 48]
 rotation = -22.0
 flip_x = false
 
-[potions.white_direwolf]
-family = "canines"
-emblem = "emblems/white_direwolf.png"
-liquid_color = "#456b80"
-scale = 1.2
-position = [29, 49]
-rotation = -26.0
-flip_x = false
-
-[potions.demon_hound]
-family = "canines"
-emblem = "emblems/demon_hound.png"
-liquid_color = "#77491f"
-scale = 1.0
-position = [26, 48]
-rotation = -36.0
-flip_x = false
-crop = [0, 0, 57, 68]
-
 [potions.wardog]
 family = "canines"
 emblem = "emblems/wardog.png"
@@ -307,26 +252,6 @@ position = [27, 49]
 rotation = -30.0
 flip_x = true
 
-[potions.basilisk_drone]
-family = "basilisks"
-emblem = "emblems/basilisk_drone.png"
-liquid_color = "#763529"
-scale = 1.15
-position = [28, 48]
-rotation = -30.0
-flip_x = false
-crop = [0, 0, 66, 83]
-
-[potions.basilisk_sentry]
-family = "basilisks"
-emblem = "emblems/basilisk_sentry.png"
-liquid_color = "#386d55"
-scale = 1.25
-position = [26, 49]
-rotation = -30.0
-flip_x = false
-crop = [0, 0, 41, 64]
-
 [potions.bear]
 family = "bears"
 emblem = "emblems/bear.png"
@@ -335,80 +260,6 @@ scale = 1.1
 position = [28, 49]
 rotation = -26.0
 flip_x = false
-
-[potions.demon_alp]
-family = "alps"
-emblem = "emblems/demon_alp.png"
-liquid_color = "#30567c"
-scale = 1.1
-position = [28, 49]
-rotation = -26.0
-flip_x = false
-
-[potions.hexe_leader]
-family = "hexen"
-emblem = "emblems/hexe_leader.png"
-liquid_color = "#7c3443"
-scale = 1.05
-position = [26, 50]
-rotation = -30.0
-flip_x = false
-
-[potions.greenwood_schrat]
-family = "schrats"
-emblem = "emblems/greenwood_schrat.png"
-liquid_color = "#804329"
-scale = 1.15
-position = [30, 48]
-rotation = -22.0
-flip_x = false
-crop = [7, 35, 88, 114]
-
-[potions.redback]
-family = "spiders"
-emblem = "emblems/redback.png"
-liquid_color = "#7a1e2c"
-scale = 1.05
-position = [27, 49]
-rotation = -22.0
-flip_x = false
-
-[potions.rock_unhold]
-family = "unholds"
-emblem = "emblems/rock_unhold.png"
-liquid_color = "#32617f"
-scale = 1.15
-position = [27, 49]
-rotation = -28.0
-flip_x = false
-crop = [0, 0, 90, 73]
-
-[potions.skin_ghoul]
-family = "ghouls"
-emblem = "emblems/skin_ghoul.png"
-liquid_color = "#4c5679"
-scale = 1.15
-position = [28, 49]
-rotation = -26.0
-flip_x = false
-
-[potions.stollwurm]
-family = "wyrms"
-emblem = "emblems/stollwurm.png"
-liquid_color = "#7a335f"
-scale = 1.2
-position = [28, 49]
-rotation = -26.0
-flip_x = false
-
-[potions.necrosavant_lord]
-family = "necrosavants"
-emblem = "emblems/necrosavant_lord.png"
-liquid_color = "#493778"
-scale = 1.1
-position = [27, 50]
-rotation = -30.0
-flip_x = true
 
 [potions.fault_finder]
 family = "cultists"

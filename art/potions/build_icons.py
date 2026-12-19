@@ -326,7 +326,7 @@ def build(config_path, only=None, output=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config', type=Path, default=HERE/'icons.toml')
-    parser.add_argument('--only', help='Rebuild a single potion, e.g. redback')
+    parser.add_argument('--only', help='Rebuild a single potion, e.g. bear')
     parser.add_argument('--output', type=Path, help='Alternate output mod root for scratch previews')
     args = parser.parse_args()
     try:

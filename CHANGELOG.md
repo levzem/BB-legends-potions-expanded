@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0
+
+- Requires Legends 20.0.9 or newer. Removed 16 conflicting potions added by Legends. Save game compatible.
+- Removed support for Always Anatomists because compatibility with the new Legends potions is unclear.
+- Mummy's Curse now grants immunity to Curse of the Mummy.
+
 ## 1.1.0
 
 - Added Breditor support for all 35 potions

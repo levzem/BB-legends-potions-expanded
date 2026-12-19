@@ -10,8 +10,8 @@ local bookOrders = {
 		"Geist", "Wicht", "Winselmutter", "Necromancer", "Fault Finder"
 	],
 	beasts = [
-		"Donkey", "Horse", "Wardog", "Sighthound", "Demon Hound", "Direwolf", "White Direwolf", "Hyena", "Bear",
-		"Nachzehrer", "Skin Ghoul", "Webknecht", "Redback Spider",
+		"Donkey", "Horse", "Wardog", "Sighthound", "Demon Hound", "Direwolf", "White Direwolf", "Hyena", "Raging Hyena", "Bear",
+		"Nachzehrer", "Skin Ghoul", "Webknecht", "Redback",
 		"Serpent", "Basilisk Drone", "Basilisk Sentry", "Lindwurm", "Stollwurm",
 		"Unhold", "Rock Unhold", "Schrat", "Greenwood Schrat", "Alp", "Demon Alp", "Hexe", "Hexe Leader", "Ifrit"
 	],

@@ -2,30 +2,6 @@
 	Definitions = [
 		// Orcs
 		{
-			Key = "orc_behemoth",
-			Name = "Behemoth's Fury",
-			Description = "A behemoth's glands lend their brutal urgency to the drinker's blood. Summoning a burst of speed becomes far less exhausting.",
-			Tooltip = "Adrenaline costs [color=%positive%]60%[/color] less Fatigue.",
-			EffectScript = "scripts/skills/effects/legend_orc_behemoth_potion_effect",
-			PotionFlag = "OrcBehemoth",
-			EnemyTypes = [::Const.EntityType.LegendOrcBehemoth],
-			IsLegendary = false,
-			ResearchBook = "greenskins",
-			CreatureName = "Orc Behemoth"
-		},
-		{
-			Key = "orc_elite",
-			Name = "Ironback Tonic",
-			Description = "Dense orc sinew, reduced to a metallic syrup, strengthens the muscles that bear armor and weapons.",
-			Tooltip = "Reduce Fatigue and Initiative penalties from equipped headgear, body armor and held items by [color=%positive%]20%[/color]",
-			EffectScript = "scripts/skills/effects/legend_orc_elite_potion_effect",
-			PotionFlag = "OrcElite",
-			EnemyTypes = [::Const.EntityType.LegendOrcElite],
-			IsLegendary = false,
-			ResearchBook = "greenskins",
-			CreatureName = "Orc Elite"
-		},
-		{
 			Key = "orc_mad_berserker",
 			Name = "Sweetness of Pain",
 			Description = "You embrace the suck. Pain no longer brings fear.",
@@ -102,22 +78,10 @@
 			CreatureName = "Ancient Gladiator"
 		},
 		{
-			Key = "conqueror",
-			Name = "Conqueror's Draught",
-			Description = "Minerals distilled from an ancient conqueror's bones seal torn blood vessels before a wound can bleed.",
-			Tooltip = "Immune to bleeding",
-			EffectScript = "scripts/skills/effects/legend_conqueror_potion_effect",
-			PotionFlag = "Conqueror",
-			EnemyTypes = [::Const.EntityType.SkeletonBoss],
-			IsLegendary = true,
-			ResearchBook = "legendary",
-			CreatureName = "Conqueror"
-		},
-		{
 			Key = "mummy_infantry",
 			Name = "Mummy's Curse",
-			Description = "Those who strike you feel the weight of an ancient curse settle into their limbs.",
-			Tooltip = "Every successful attack hit against you costs [color=%positive%]5[/color] additional Fatigue for the attacker.",
+			Description = "The funerary rites of the embalmed are etched into your flesh. Their dying curse can no longer take hold.",
+			Tooltip = "Immune to Curse of the Mummy.",
 			EffectScript = "scripts/skills/effects/legends_potions_expanded_mummy_infantry_potion_effect",
 			PotionFlag = "PotionsExpandedMummyInfantry",
 			EnemyTypes = [::Const.EntityType.LegendMummyLight, ::Const.EntityType.LegendMummyMedium],
@@ -164,18 +128,6 @@
 
 		// Undead
 		{
-			Key = "fallen_betrayer",
-			Name = "Betrayer's Bile",
-			Description = "A bitter draught drawn from a heart that would not stay dead. Each blow carries a little of its crushing burden.",
-			Tooltip = "Successful hits inflict [color=%positive%]50%[/color] more Fatigue",
-			EffectScript = "scripts/skills/effects/legend_fallen_betrayer_potion_effect",
-			PotionFlag = "FallenBetrayer",
-			EnemyTypes = [::Const.EntityType.ZombieBetrayer],
-			IsLegendary = false,
-			ResearchBook = "undead",
-			CreatureName = "Fallen Betrayer"
-		},
-		{
 			Key = "treasure_hunter",
 			Name = "Ichor of Preservation",
 			Description = "The preserving ichor of an ancient tomb makes your body a little harder to destroy.",
@@ -210,30 +162,6 @@
 			IsLegendary = false,
 			ResearchBook = "undead",
 			CreatureName = "Wicht"
-		},
-		{
-			Key = "necrosavant_lord",
-			Name = "Lord's Last Escape",
-			Description = "The essence of an elder blood-drinker makes a wounded body slip through gaps no watchful enemy should permit.",
-			Tooltip = "Ignore enemy Zones of Control while below [color=%negative%]50%[/color] Hitpoints",
-			EffectScript = "scripts/skills/effects/legend_necrosavant_lord_potion_effect",
-			PotionFlag = "NecrosavantLore",
-			EnemyTypes = [::Const.EntityType.LegendVampireLord],
-			IsLegendary = false,
-			ResearchBook = "undead",
-			CreatureName = "Necrosavant Lord"
-		},
-		{
-			Key = "demon_hound",
-			Name = "Hellhound's Breath",
-			Description = "This acrid distillate makes every breath burn. When the burning subsides, the lungs recover their strength with unnatural speed.",
-			Tooltip = "[color=%positive%]+3[/color] Fatigue Recovery per turn",
-			EffectScript = "scripts/skills/effects/legend_demon_hound_potion_effect",
-			PotionFlag = "DemonHound",
-			EnemyTypes = [::Const.EntityType.LegendDemonHound],
-			IsLegendary = false,
-			ResearchBook = "beasts",
-			CreatureName = "Demon Hound"
 		},
 
 		// Cultists
@@ -310,132 +238,6 @@
 			IsLegendary = false,
 			ResearchBook = "beasts",
 			CreatureName = "Sighthound"
-		},
-
-		// Basilisks
-		{
-			Key = "basilisk_drone",
-			Name = "Ironbeak Tincture",
-			Description = "An instinct for the killing blow guides your weapons toward exposed heads.",
-			Tooltip = "[color=%positive%]+15%[/color] damage on head hits, with melee or ranged attacks.",
-			EffectScript = "scripts/skills/effects/legends_potions_expanded_basilisk_drone_potion_effect",
-			PotionFlag = "PotionsExpandedBasiliskDrone",
-			EnemyTypes = [::Const.EntityType.LegendBasiliskDrone],
-			IsLegendary = false,
-			ResearchBook = "beasts",
-			CreatureName = "Basilisk Drone"
-		},
-		{
-			Key = "basilisk_sentry",
-			Name = "Unblinking Eye",
-			Description = "Your unblinking eyes are used to the horrors that would freeze another person in terror.",
-			Tooltip = "Immune to Horrified.",
-			EffectScript = "scripts/skills/effects/legends_potions_expanded_basilisk_sentry_potion_effect",
-			PotionFlag = "PotionsExpandedBasiliskSentry",
-			EnemyTypes = [::Const.EntityType.LegendBasiliskSentry],
-			IsLegendary = false,
-			ResearchBook = "beasts",
-			CreatureName = "Basilisk Sentry"
-		},
-
-		// Beasts
-		{
-			Key = "white_direwolf",
-			Name = "Winterfang Essence",
-			Description = "A white direwolf's hunting focus survives in this pale liquid. A flurry of enemy attacks can no longer overwhelm the senses.",
-			Tooltip = "Immune to Overwhelm",
-			EffectScript = "scripts/skills/effects/legend_white_direwolf_potion_effect",
-			PotionFlag = "WhiteDirewolf",
-			EnemyTypes = [::Const.EntityType.LegendWhiteDirewolf],
-			IsLegendary = false,
-			ResearchBook = "beasts",
-			CreatureName = "White Direwolf"
-		},
-		{
-			Key = "rock_unhold",
-			Name = "Mountainhide Elixir",
-			Description = "Stone-heavy marrow hardens the flesh beneath armor, lending every plate and padded layer greater protection.",
-			Tooltip = "[color=%positive%]+15%[/color] total Head and Body Armor",
-			EffectScript = "scripts/skills/effects/legend_rock_unhold_potion_effect",
-			PotionFlag = "RockUnhold",
-			EnemyTypes = [::Const.EntityType.LegendRockUnhold],
-			IsLegendary = false,
-			ResearchBook = "beasts",
-			CreatureName = "Rock Unhold"
-		},
-		{
-			Key = "redback",
-			Name = "Redback Venom Serum",
-			Description = "New glands seep a trace of redback venom onto every weapon the drinker handles. A wound delivers enough to unmake an enemy's coordination.",
-			Tooltip = "Attacks dealing at least [color=%negative%]" + ::Const.Combat.PoisonEffectMinDamage + "[/color] Hitpoints damage apply Redback Spider Poison to susceptible targets. Further hits refresh its duration without adding another stack.",
-			EffectScript = "scripts/skills/effects/legend_redback_potion_effect",
-			PotionFlag = "Redback",
-			EnemyTypes = [::Const.EntityType.LegendRedbackSpider],
-			IsLegendary = false,
-			ResearchBook = "beasts",
-			CreatureName = "Redback Spider"
-		},
-		{
-			Key = "stollwurm",
-			Name = "Wyrmspine Draught",
-			Description = "This heavy distillate reinforces the nerves with the stubborn resilience of a stollwurm. Blows can hurt, but cannot stun.",
-			Tooltip = "Immune to Stun",
-			EffectScript = "scripts/skills/effects/legend_stollwurm_potion_effect",
-			PotionFlag = "Stollwurm",
-			EnemyTypes = [::Const.EntityType.LegendStollwurm],
-			IsLegendary = false,
-			ResearchBook = "beasts",
-			CreatureName = "Stollwurm"
-		},
-
-		// Occult
-		{
-			Key = "demon_alp",
-			Name = "Draught of the Watchful Eye",
-			Description = "Distilled nightmare opens a sense that watches every approach at once. Even a closing circle of enemies offers no distraction.",
-			Tooltip = "Enemies gain no surround bonus against this character",
-			EffectScript = "scripts/skills/effects/legend_demon_alp_potion_effect",
-			PotionFlag = "DemonAlp",
-			EnemyTypes = [::Const.EntityType.LegendDemonAlp],
-			IsLegendary = false,
-			ResearchBook = "beasts",
-			CreatureName = "Demon Alp"
-		},
-		{
-			Key = "hexe_leader",
-			Name = "Matriarch's Consolation",
-			Description = "A whisper lingers in this sweet-smelling liquor. Whenever courage falters, it calls the mind back from the brink.",
-			Tooltip = "Re-roll each failed morale check once",
-			EffectScript = "scripts/skills/effects/legend_hexe_leader_potion_effect",
-			PotionFlag = "HexeLeader",
-			EnemyTypes = [::Const.EntityType.LegendHexeLeader],
-			IsLegendary = false,
-			ResearchBook = "beasts",
-			CreatureName = "Hexe Leader"
-		},
-		{
-			Key = "greenwood_schrat",
-			Name = "Heartwood Infusion",
-			Description = "Thick green sap teaches living flesh the patience of wood. New wounds still need healing, but their pain no longer hinders the body in battle.",
-			Tooltip = "Fresh injuries have no effect during the battle in which they are received",
-			EffectScript = "scripts/skills/effects/legend_greenwood_schrat_potion_effect",
-			PotionFlag = "GreenwoodSchrat",
-			EnemyTypes = [::Const.EntityType.LegendGreenwoodSchrat],
-			IsLegendary = false,
-			ResearchBook = "beasts",
-			CreatureName = "Greenwood Schrat"
-		},
-		{
-			Key = "skin_ghoul",
-			Name = "Marrowseeker Tincture",
-			Description = "A skin ghoul's ravenous instincts settle into the hands, guiding every strike toward the body's most fragile places.",
-			Tooltip = "[color=%positive%]40%[/color] lower damage threshold to inflict injuries with melee and ranged attacks",
-			EffectScript = "scripts/skills/effects/legend_skin_ghoul_potion_effect",
-			PotionFlag = "Skinghoul",
-			EnemyTypes = [::Const.EntityType.LegendSkinGhoul],
-			IsLegendary = false,
-			ResearchBook = "beasts",
-			CreatureName = "Skin Ghoul"
 		},
 	],
 	ByKey = {},

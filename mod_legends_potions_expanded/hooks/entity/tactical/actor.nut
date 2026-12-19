@@ -2,22 +2,6 @@
 {
 	q.m.PotionsExpandedWalkingSteps <- [];
 	q.m.PotionsExpandedQueenPath <- false;
-	q.onDamageReceived = @(__original) function (_attacker, _skill, _hitInfo)
-	{
-		local attacker = _attacker;
-		if (typeof attacker == "instance")
-		{
-			attacker = attacker.get();
-		}
-		if (this.isAlive() && this.isPlacedOnMap() && (_hitInfo.DamageRegular != 0 || _hitInfo.DamageArmor != 0)
-			&& attacker != null && attacker.isAlive() && _skill != null && _skill.isAttack()
-			&& this.getSkills().hasSkill("effects.legends_potions_expanded_mummy_infantry_potion"))
-		{
-			attacker.setFatigue(::Math.min(attacker.getFatigueMax(), attacker.getFatigue() + 5));
-		}
-		return __original(_attacker, _skill, _hitInfo);
-	};
-
 	q.onAttackOfOpportunity = @(__original) function (_entity, _isOnEnter)
 	{
 		local hound = this.getSkills().getSkillByID("effects.legends_potions_expanded_wardog_potion");

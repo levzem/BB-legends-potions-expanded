@@ -23,14 +23,20 @@
 	q.onCombatFinished = @(__original) function ()
 	{
 		local result = __original();
-		::LegendsPotionsExpanded.Potions.clearPendingDrops();
+		if (::LegendsPotionsExpanded.isEnabled(this))
+		{
+			::LegendsPotionsExpanded.Potions.clearPendingDrops();
+		}
 		return result;
 	};
 
 	q.onSpawnAssets = @(__original) function ()
 	{
 		local result = __original();
-		::LegendsPotionsExpanded.Potions.clearPendingDrops();
+		if (::LegendsPotionsExpanded.isEnabled(this))
+		{
+			::LegendsPotionsExpanded.Potions.clearPendingDrops();
+		}
 		return result;
 	};
 });

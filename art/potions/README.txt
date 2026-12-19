@@ -4,8 +4,8 @@ POTION ART
 Run from the mod folder (Python 3.11+):
 
     just art-setup              Install Pillow in .venv-art
-    just icons                 Build all 35 potion/skill icon pairs
-    just icon redback          Build one pair
+    just icons                 Build all 19 potion/skill icon pairs
+    just icon bear             Build one pair
 
 To use an existing Python with Pillow, set ICON_PYTHON=/path/to/python.
 
@@ -29,9 +29,9 @@ Settings
 --------
 Edit icons.toml, then rebuild. Each potion can override the [emblem] defaults:
 
-    [potions.redback]
-    family = "spiders"
-    emblem = "emblems/redback.png"
+    [potions.bear]
+    family = "bears"
+    emblem = "emblems/bear.png"
     liquid_color = "#7a1e2c"
     scale = 1.0
     position = [28, 47]
@@ -57,4 +57,4 @@ Outputs
 
 For a preview without overwriting the shipped PNGs:
 
-    .venv-art/bin/python art/potions/build_icons.py --only redback --output /tmp/potion-preview
+    .venv-art/bin/python art/potions/build_icons.py --only bear --output /tmp/potion-preview

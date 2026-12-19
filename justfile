@@ -20,7 +20,7 @@ art-setup:
 icons:
     {{icon_python}} art/potions/build_icons.py
 
-# Rebuild one potion after adjusting icons.toml, e.g. just icon redback.
+# Rebuild one potion after adjusting icons.toml, e.g. just icon bear.
 icon name:
     {{icon_python}} art/potions/build_icons.py --only {{quote(name)}}
 
@@ -32,7 +32,7 @@ zip:
     mkdir -p dist
     stage=$(mktemp -d dist/.build.XXXXXX)
     trap 'rm -rf "$stage"' EXIT
-    zip -q -X -r "$stage/$MOD_ZIP" scripts mod_legends_potions_expanded gfx ui -i '*.nut' '*.png' '*.js'
+    zip -q -X -r "$stage/$MOD_ZIP" scripts mod_legends_potions_expanded gfx ui -i '*.nut' '*.png' '*.js' -x '*/._*' '*/__MACOSX/*' '*/.DS_Store'
     unzip -tq "$stage/$MOD_ZIP"
     mv -f "$stage/$MOD_ZIP" "dist/$MOD_ZIP"
 

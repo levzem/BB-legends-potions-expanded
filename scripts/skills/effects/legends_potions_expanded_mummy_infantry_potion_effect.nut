@@ -6,12 +6,17 @@ this.legends_potions_expanded_mummy_infantry_potion_effect <- this.inherit("scri
 		this.anatomist_potion_effect.create();
 		this.m.ID = "effects.legends_potions_expanded_mummy_infantry_potion";
 		this.m.Name = "Mummy's Curse";
-		this.m.Description = "Those who strike you feel the weight of an ancient curse settle into their limbs.";
+		this.m.Description = this.m.Potion.Description;
 		this.m.Icon = "skills/legends_potions_expanded_mummy_infantry_potion.png";
 	}
 
 	function getActorHoverTooltip(_activeEntity, _stacks = 1)
 	{
-		return "Every successful attack hit against you costs [color=%positive%]5[/color] additional Fatigue for the attacker.";
+		return this.m.Potion.Tooltip;
+	}
+
+	function onAdded()
+	{
+		this.getContainer().removeByID("effects.legend_curse_of_the_mummy");
 	}
 });

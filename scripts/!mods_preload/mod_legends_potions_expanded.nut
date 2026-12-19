@@ -1,8 +1,7 @@
 ::LegendsPotionsExpanded <- {
 	ID = "mod_legends_potions_expanded",
 	Name = "Legends: Potions Expanded",
-	Version = "1.1.0",
-	Origins = { ["scenario.anatomists"] = true },
+	Version = "2.0.0",
 
 	function isEnabled(_origin)
 	{
@@ -10,12 +9,17 @@
 		{
 			return false;
 		}
-		return _origin != null && (_origin.getID() in this.Origins || "modAlwaysAnatomists" in getroottable());
+		if (_origin == null || !("m" in _origin) || _origin.m == null || !("LegendAnatomistPotions" in _origin.m))
+		{
+			return false;
+		}
+		local recipes = _origin.m.LegendAnatomistPotions;
+		return typeof recipes == "array" && recipes.len() > 0;
 	}
 };
 
 ::LegendsPotionsExpanded.Mod <- ::Hooks.register(::LegendsPotionsExpanded.ID, ::LegendsPotionsExpanded.Version, ::LegendsPotionsExpanded.Name);
-::LegendsPotionsExpanded.Mod.require("mod_legends >= 19.4.0", "mod_modern_hooks >= 0.7.0", "dlc_paladins");
+::LegendsPotionsExpanded.Mod.require("mod_legends >= 20.0.9", "mod_modern_hooks >= 0.7.0", "dlc_paladins");
 ::LegendsPotionsExpanded.Mod.queue(">mod_legends", function ()
 {
 	::include("mod_legends_potions_expanded/load.nut");
